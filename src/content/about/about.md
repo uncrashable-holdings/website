@@ -7,7 +7,7 @@ lastUpdated: "2026-11-30"
 lastReviewed: "2026-07-07"
 ---
 
-**Utomy McLamb is the founder of Uncrashable Holdings and a Continuity Architect, the practitioner behind the AOIDR framework and the Invisible Fragility Index. He has passed the Series 65 (Uniform Investment Adviser Law Examination), and Uncrashable Holdings operates as a veteran-founded practice pursuing Service-Disabled Veteran-Owned Small Business (SDVOSB) certification.**
+**Utomy McLamb is the founder of Uncrashable Holdings and a Continuity Architect, the practitioner behind the AOIDR framework and the Invisible Fragility Index. He has passed the Series 65 (Uniform Investment Adviser Law Examination), and Uncrashable Holdings operates as a veteran-founded practice.**
 
 ---
 
