@@ -3,7 +3,7 @@ title: "About"
 exclusiveResponsibility: "Names the founder of Uncrashable Holdings, his credentials, and the origin story behind the AOIDR framework."
 status: "Published"
 references: ["invisible-fragility", "aoidr"]
-lastUpdated: "2026-11-13"
+lastUpdated: "2026-11-30"
 lastReviewed: "2026-07-07"
 ---
 

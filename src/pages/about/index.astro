@@ -17,5 +17,27 @@ const { Content } = await render(page);
   status={page.data.status}
   evidenceLevel={page.data.evidenceLevel}
 >
-  <Content />
+  <figure class="founder">
+    <picture>
+      <source srcset="/images/utomy-mclamb.webp" type="image/webp" />
+      <img
+        src="/images/utomy-mclamb.jpg"
+        alt="Utomy McLamb, founder of Uncrashable Holdings"
+        width="640"
+        height="800"
+      />
+    </picture>
+  </figure>
+  <div class="about-body">
+    <Content />
+  </div>
 </FrameworkLayout>
+
+<style>
+  .founder { float: right; width: 220px; margin: 0.25rem 0 1rem 1.75rem; }
+  .founder img { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--indigo-deep); }
+  .about-body :global(hr) { clear: both; }
+  @media (max-width: 560px) {
+    .founder { float: none; width: 180px; margin: 0 0 1.5rem 0; }
+  }
+</style>
