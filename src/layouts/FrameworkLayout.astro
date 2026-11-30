@@ -4,6 +4,8 @@ import BaseLayout from './BaseLayout.astro';
 interface Props {
   title: string;
   exclusiveResponsibility: string;
+  // Editorial lifecycle status (Draft, Published, Canonical, Revise, Retire).
+  // Kept in frontmatter for the owner's system; never rendered to readers.
   status: string;
   evidenceLevel?: string;
   // Set by the framework/[slug].astro route only. The five pillars, AOIDR,
@@ -14,7 +16,7 @@ interface Props {
   // frontmatter. Currently just Continuity Scan and IFI.
   faq?: { question: string; answer: string }[];
 }
-const { title, status, exclusiveResponsibility, isFrameworkTerm = false, faq } = Astro.props;
+const { title, exclusiveResponsibility, isFrameworkTerm = false, faq } = Astro.props;
 
 const site = Astro.site ?? new URL('https://uncrashableholdings.com');
 const pageUrl = new URL(Astro.url.pathname, site).toString();
@@ -60,9 +62,6 @@ crumbs.push({ name: title, url: pageUrl });
     {isFrameworkTerm && <script type="application/ld+json" set:html={JSON.stringify(definedTerm)} />}
     {faqPage && <script type="application/ld+json" set:html={JSON.stringify(faqPage)} />}
   </Fragment>
-  <p class="status-badge">
-    {status}
-  </p>
   <h1>{title}</h1>
   <div class="content">
     <slot />
