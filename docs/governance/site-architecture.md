@@ -187,7 +187,7 @@ Same skeleton across all five for consistency (consistency signals a real taxono
 - Relevant proof point or story if you have one
 - CTA into the Continuity Scan, last, not first
 
-For Military specifically: lead with the approved language pattern (veteran-founded practice pursuing SDVOSB certification), and do not use insignia, seals, or "endorsed/military-approved" language anywhere on the page or in its image alt text.
+For Military specifically: lead with the approved language pattern (veteran-founded practice), and make no certification or registration claim that has not been granted, such as SDVOSB. Do not use insignia, seals, or "endorsed/military-approved" language anywhere on the page or in its image alt text.
 
 **The Canonical Link Rule, confirmed across two verticals, applies to every one:** the first natural mention of a canonical page must be a real editorial link. Every mention after that stays plain text unless a second link genuinely improves navigation. Every vertical, by the nature of what it's for, ends up with a minimum of three canonical links, AOIDR, Invisible Fragility, and Continuity Scan, not because a rule demands exactly three, but because a vertical's own job, applying the framework to a specific world's fragility pattern and pointing toward the diagnostic entry point, structurally requires naming all three. Additional links beyond those three are fine when they're editorially earned, not added to hit a number. When drafting the CTA at the close, if the Continuity Scan has already been linked once in the body, the CTA itself can stay as a plain button rather than a second competing text link, they're different UI roles, not a duplicate mention.
 
