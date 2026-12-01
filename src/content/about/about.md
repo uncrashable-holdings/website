@@ -25,6 +25,6 @@ Our mission is to make one million people Uncrashable.
 
 Not by eliminating risk, but by reducing the fragility that makes ordinary disruptions catastrophic.
 
-Through accessible education, published works, community workshops, diagnostics, and Continuity Architecture, we aim to make continuity a standard of living, leading, building, and creating.
+Through accessible education, community workshops, diagnostics, and [Continuity Architecture](/continuity-architecture), we aim to make continuity a standard of living, leading, building, and creating.
 
 Continuity should not be a privilege reserved for those with extraordinary wealth. It should be a principle available to anyone with something worth protecting.

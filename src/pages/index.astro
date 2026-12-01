@@ -42,6 +42,20 @@ const crumbs = [{ name: 'Home', url: site.toString() }];
       </p>
     </div>
 
+    <section class="recognize" aria-labelledby="recognize-heading">
+      <h2 id="recognize-heading">What does fragility look like?</h2>
+      <p class="recognize-lead">Everything works. Until you can't.</p>
+      <p class="dim">Invisible Fragility often hides inside otherwise successful lives.</p>
+      <ul class="pillars">
+        <li><span class="letter" aria-hidden="true">A</span><div><a href="/framework/authority">Authority</a><p>Nobody else knows who can make the decisions.</p></div></li>
+        <li><span class="letter" aria-hidden="true">O</span><div><a href="/framework/ownership">Ownership</a><p>Assets are owned, but control cannot easily transfer.</p></div></li>
+        <li><span class="letter" aria-hidden="true">I</span><div><a href="/framework/income">Income</a><p>Money stops coming in when you stop working.</p></div></li>
+        <li><span class="letter" aria-hidden="true">D</span><div><a href="/framework/documentation">Documentation</a><p>Critical information lives in someone's head.</p></div></li>
+        <li><span class="letter" aria-hidden="true">R</span><div><a href="/framework/resilience">Resilience</a><p>Recovery depends on the person who is unavailable.</p></div></li>
+      </ul>
+      <p class="recognize-question">If you were suddenly unavailable, what breaks first?</p>
+    </section>
+
     <p>
       Uncrashable Holdings built <a href="/framework/aoidr">AOIDR</a> to diagnose it, five pillars, one framework, examined at increasing depth through the
       <a href="/diagnostics">diagnostics</a> that follow.
@@ -51,7 +65,7 @@ const crumbs = [{ name: 'Home', url: site.toString() }];
       <p class="mission-label">Our mission</p>
       <h2 id="mission-heading">Making 1 Million People Uncrashable.</h2>
       <p>
-        Through education, awareness, and Continuity Architecture, we are working toward a future where what people build can withstand their absence.
+        Through education, awareness, and <a href="/continuity-architecture">Continuity Architecture</a>, we are working toward a future where what people build can withstand their absence.
       </p>
       <p class="dim">Risk will always exist. Fragility doesn't have to.</p>
     </section>
@@ -59,6 +73,32 @@ const crumbs = [{ name: 'Home', url: site.toString() }];
     <p>
       The framework applies differently depending on where you stand. <a href="/verticals">Explore how it applies</a> to your world.
     </p>
+
+    <section class="journey" aria-labelledby="journey-heading">
+      <h2 id="journey-heading">From awareness to architecture</h2>
+      <ol class="stages">
+        <li>
+          <p class="stage-tag">Awareness · Recognize it</p>
+          <a href="/diagnostics/continuity-scan">Continuity Scan</a>
+          <p>Discover what might stop working.</p>
+        </li>
+        <li>
+          <p class="stage-tag">Measurement · Measure it</p>
+          <a href="/diagnostics/ifi">Invisible Fragility Index</a>
+          <p>Identify the severity and concentration of fragility.</p>
+        </li>
+        <li>
+          <p class="stage-tag">Investigation · Understand it</p>
+          <a href="/diagnostics/continuity-stress-test">Continuity Stress Test</a>
+          <p>Examine dependencies and structural weaknesses.</p>
+        </li>
+        <li>
+          <p class="stage-tag">Implementation · Rebuild it</p>
+          <a href="/continuity-architecture">Continuity Architecture</a>
+          <p>Design structures that can function without you.</p>
+        </li>
+      </ol>
+    </section>
 
     <div class="cta-line">
       <p>
@@ -88,6 +128,17 @@ const crumbs = [{ name: 'Home', url: site.toString() }];
   .direct-answer p { font-weight: 500; }
   .cta-line { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(122, 128, 196, 0.25); }
   .about-line { margin-top: 2rem; font-size: 0.9rem; }
+  .recognize, .journey { margin: 2.75rem 0; }
+  .recognize h2, .journey h2 { font-weight: 500; font-size: 1.6rem; line-height: 1.25; margin: 0 0 0.75rem; }
+  .recognize-lead { font-weight: 500; margin-bottom: 0.25rem; }
+  .pillars, .stages { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; }
+  .pillars li { display: grid; grid-template-columns: 2.25rem 1fr; gap: 0.75rem; align-items: start; border-left: 2px solid var(--indigo-deep); padding-left: 1rem; }
+  .letter { font-family: 'Fraunces Variable', 'Fraunces', Georgia, serif; color: var(--gold); font-size: 1.6rem; line-height: 1.1; }
+  .pillars p, .stages p { margin: 0.15rem 0 0; }
+  .recognize-question { font-weight: 500; margin-top: 1.5rem; }
+  .stages li { border-left: 2px solid var(--indigo-deep); padding-left: 1rem; }
+  .stages a { font-weight: 500; }
+  .stage-tag { color: var(--gold); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 0.25rem; }
   .mission { margin: 2.5rem 0; }
   .mission-label { color: var(--gold); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.5rem; }
   .mission h2 { font-weight: 500; font-size: 1.6rem; line-height: 1.25; margin: 0 0 1rem; }
