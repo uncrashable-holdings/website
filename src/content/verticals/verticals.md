@@ -4,19 +4,19 @@ exclusiveResponsibility: "Explains that Invisible Fragility takes a different sh
 status: "Published"
 evidenceLevel: "D"
 references: ["homeowner", "business-owner", "nonprofit", "athlete", "creatives", "aoidr"]
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 lastReviewed: "2026-07-07"
 ---
 
 **The [AOIDR](/framework/aoidr) framework does not change from one setting to another. What changes is how Invisible Fragility appears. A household depends on different structures than a nonprofit. A privately held business faces different continuity pressures than an athletic career. The framework remains consistent. Its application becomes specific.**
 
-### Homeowner
+### Household
 
 A household may look organized while one person still carries the accounts, decisions, routines, and knowledge that keep it functioning.
 
 How households continue running without depending on one person to carry everything.
 
-[Explore Homeowner →](/verticals/homeowner)
+[Explore Household →](/verticals/homeowner)
 
 ### Business Owner
 
