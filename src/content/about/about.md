@@ -21,10 +21,10 @@ Continuity comes first. Optimization comes after.
 
 ## One Million Uncrashable
 
-Our mission is to make one million people Uncrashable.
+The mission of Uncrashable Holdings is to make one million people Uncrashable.
 
 Not by eliminating risk, but by reducing the fragility that makes ordinary disruptions catastrophic.
 
-Through accessible education, community workshops, diagnostics, and [Continuity Architecture](/continuity-architecture), we aim to make continuity a standard of living, leading, building, and creating.
+Through accessible education, community workshops, diagnostics, and [Continuity Architecture](/continuity-architecture), Uncrashable Holdings aims to make continuity a standard of living, leading, building, and creating.
 
 Continuity should not be a privilege reserved for those with extraordinary wealth. It should be a principle available to anyone with something worth protecting.
