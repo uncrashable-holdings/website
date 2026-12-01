@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/ifi", "destination": "/diagnostics/ifi", "permanent": true },
+    { "source": "/ifi/", "destination": "/diagnostics/ifi", "permanent": true }
+  ]
+}
