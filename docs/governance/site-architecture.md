@@ -174,11 +174,11 @@ This is the connective-tissue page your v1 document was missing. It's where the 
 ### Diagnostic Pages (Scan / IFI / CST)
 Proven across three real pages, not a guess: each answers exactly five questions and nothing more. What is it? What does it do? Who is it for? What comes next? How does it connect to the rest of the methodology? Shorter than the Framework pages is correct here, not a compromise, since these are instruments being described, not concepts being taught for the first time. The IFI page in particular should state its methodology in plain, extractable language: 25 questions, 5 pillars, 0-4 scoring, 8-band reveal. AI engines love a clearly stated methodology because it's inherently quotable and verifiable.
 
-### Vertical Pages (Military, Homeowner, Business Owner, Nonprofit, Athlete)
+### Vertical Pages (Military, Household, Business Owner, Nonprofit, Athlete)
 Same skeleton across all five for consistency (consistency signals a real taxonomy to a crawler, not five disconnected marketing pages). But the question each one answers is not "why should you hire us," it's **"what does invisible fragility uniquely look like in this world."** If all five end in the same CTA with the nouns swapped, they're interchangeable, and interchangeable pages don't get cited individually because there's no reason for a crawler to prefer one over another:
 - Who this is for, one paragraph, direct language
 - What invisible fragility specifically looks like here, named concretely:
-  - **Homeowner** — equity, title, debt, survivor planning
+  - **Household** — equity, title, debt, survivor planning
   - **Nonprofit** — founder dependence, board governance, restricted funding
   - **Athlete** — earning window, identity transition, endorsement concentration
   - **Military** — PCS cycles, deployments, survivor benefits, transition risk

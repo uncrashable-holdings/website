@@ -162,4 +162,6 @@ No diagnosis.
 
 Just a clearer view of what still works when competition is no longer possible.
 
+To evaluate your exposure independently, take the [Athlete Invisible Fragility Index](https://tally.so/r/Bzl2YR).
+
 <a href="/diagnostics/continuity-scan" class="action">Start the Continuity Scan →</a>
