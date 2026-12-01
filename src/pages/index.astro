@@ -47,6 +47,15 @@ const crumbs = [{ name: 'Home', url: site.toString() }];
       <a href="/diagnostics">diagnostics</a> that follow.
     </p>
 
+    <section class="mission" aria-labelledby="mission-heading">
+      <p class="mission-label">Our mission</p>
+      <h2 id="mission-heading">Making 1 Million People Uncrashable.</h2>
+      <p>
+        Through education, awareness, and Continuity Architecture, we are working toward a future where what people build can withstand their absence.
+      </p>
+      <p class="dim">Risk will always exist. Fragility doesn't have to.</p>
+    </section>
+
     <p>
       The framework applies differently depending on where you stand. <a href="/verticals">Explore how it applies</a> to your world.
     </p>
@@ -79,5 +88,8 @@ const crumbs = [{ name: 'Home', url: site.toString() }];
   .direct-answer p { font-weight: 500; }
   .cta-line { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(122, 128, 196, 0.25); }
   .about-line { margin-top: 2rem; font-size: 0.9rem; }
+  .mission { margin: 2.5rem 0; }
+  .mission-label { color: var(--gold); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.5rem; }
+  .mission h2 { font-weight: 500; font-size: 1.6rem; line-height: 1.25; margin: 0 0 1rem; }
   @media (max-width: 480px) { .hero h1 { font-size: 1.75rem; } }
 </style>

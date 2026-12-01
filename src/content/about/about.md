@@ -1,9 +1,9 @@
 ---
 title: "About"
-exclusiveResponsibility: "Names the founder of Uncrashable Holdings, his credentials, and the origin story behind the AOIDR framework."
+exclusiveResponsibility: "Names the founder of Uncrashable Holdings, his credentials, the origin story behind the AOIDR framework, and the mission."
 status: "Published"
 references: ["invisible-fragility", "aoidr"]
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 lastReviewed: "2026-07-07"
 ---
 
@@ -18,3 +18,13 @@ That observation became a question, and the question became a framework. [Invisi
 Uncrashable Holdings exists to apply that framework where it matters: in the structures that hold up families' plans, founders' businesses, nonprofits' missions, athletes' careers, long after the moment that built them has passed.
 
 Continuity comes first. Optimization comes after.
+
+## One Million Uncrashable
+
+Our mission is to make one million people Uncrashable.
+
+Not by eliminating risk, but by reducing the fragility that makes ordinary disruptions catastrophic.
+
+Through accessible education, published works, community workshops, diagnostics, and Continuity Architecture, we aim to make continuity a standard of living, leading, building, and creating.
+
+Continuity should not be a privilege reserved for those with extraordinary wealth. It should be a principle available to anyone with something worth protecting.
