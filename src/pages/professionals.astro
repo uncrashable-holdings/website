@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const site = Astro.site ?? new URL('https://uncrashableholdings.com');
+const crumbs = [
+  { name: 'Home', url: site.toString() },
+  { name: 'Working With Your Professionals', url: new URL('/professionals', site).toString() },
+];
+---
+<BaseLayout
+  title="Working With Your Professionals"
+  description="How Continuity Architecture fits alongside financial advisors, attorneys, accountants, insurance professionals, and other specialists, and what it adds to the structures they build."
+  crumbs={crumbs}
+>
+  <h1>Working With Your Professionals</h1>
+  <p class="lead">
+    <a href="/continuity-architecture">Continuity Architecture</a> does not replace the professionals who build, manage, or protect your financial and organizational structures. It examines what happens when those structures must function under disruption.
+  </p>
+
+  <h2>Continuity Across Disciplines</h2>
+  <p>
+    Uncrashable Holdings works alongside financial advisors, attorneys, accountants, insurance professionals, nonprofit leaders, and other specialists to identify dependencies, strengthen coordination, and address structural gaps.
+  </p>
+
+  <h2>Where the Work Fits Together</h2>
+  <p>Each professional does the work they were trained to do. Continuity Architecture asks the question that sits next to it.</p>
+  <ul class="fit">
+    <li><strong>A financial advisor</strong> builds and manages the strategy. Continuity Architecture asks whether that strategy can still be carried out if its owner cannot.</li>
+    <li><strong>An accountant</strong> keeps the records and filings accurate. Continuity Architecture asks whether anyone else can read them and keep them current.</li>
+    <li><strong>An estate attorney</strong> drafts the documents. Continuity Architecture asks whether anyone can find them and act on them.</li>
+    <li><strong>A business consultant</strong> improves how the business runs. Continuity Architecture asks whether it keeps running without the person who runs it.</li>
+  </ul>
+
+  <p><strong>Good strategies deserve durable structures.</strong></p>
+
+  <p>
+    If you work with clients whose structures depend on a single person, <a href="/contact">get in touch</a>.
+  </p>
+</BaseLayout>
+
+<style>
+  .lead { font-weight: 500; }
+  .fit { padding-left: 1.25rem; }
+  .fit li { margin-bottom: 0.75rem; }
+</style>
