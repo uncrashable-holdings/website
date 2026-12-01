@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const site = Astro.site ?? new URL('https://uncrashableholdings.com');
+const crumbs = [
+  { name: 'Home', url: site.toString() },
+  { name: 'Continuity Notes', url: new URL('/notes', site).toString() },
+];
+
+const notes = (await getCollection('notes'))
+  .filter((n) => n.data.status === 'Published' || n.data.status === 'Canonical')
+  .sort((a, b) => b.data.date.localeCompare(a.data.date));
+
+const label = (d: string) =>
+  new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+---
+<BaseLayout
+  title="Continuity Notes"
+  description="Short notes on how continuity gaps form, how they spread, and where to look first."
+  crumbs={crumbs}
+>
+  <h1>Continuity Notes</h1>
+  <p>Short notes on how continuity gaps form, how they spread, and where to look first.</p>
+  <ul class="notes">
+    {notes.map((n) => (
+      <li>
+        <p class="when">{label(n.data.date)}</p>
+        <a href={`/notes/${n.id.replace(/\.md$/, '')}`}>{n.data.title}</a>
+      </li>
+    ))}
+  </ul>
+</BaseLayout>
+
+<style>
+  .notes {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .notes li {
+    border-left: 2px solid var(--indigo-deep);
+    padding-left: 1rem;
+  }
+  .when {
+    color: var(--cream-dim);
+    font-size: 0.85rem;
+    margin: 0 0 0.15rem;
+  }
+  .notes a {
+    font-weight: 500;
+  }
+</style>

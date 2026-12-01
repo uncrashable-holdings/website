@@ -1,0 +1,66 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const notes = await getCollection('notes');
+  return notes.map((note) => ({
+    params: { slug: note.id.replace(/\.md$/, '') },
+    props: { note },
+  }));
+}
+
+const { note } = Astro.props;
+const { Content } = await render(note);
+
+const site = Astro.site ?? new URL('https://uncrashableholdings.com');
+const pageUrl = new URL(Astro.url.pathname, site).toString();
+const crumbs = [
+  { name: 'Home', url: site.toString() },
+  { name: 'Continuity Notes', url: new URL('/notes', site).toString() },
+  { name: note.data.title, url: pageUrl },
+];
+
+const dateLabel = new Date(`${note.data.date}T12:00:00Z`).toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+
+const posting = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: note.data.title,
+  datePublished: note.data.date,
+  mainEntityOfPage: pageUrl,
+  author: { '@id': 'https://uncrashableholdings.com/#founder' },
+  publisher: { '@id': 'https://uncrashableholdings.com/#organization' },
+};
+---
+<BaseLayout title={note.data.title} description={note.data.exclusiveResponsibility} crumbs={crumbs}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(posting)} />
+  </Fragment>
+  <p class="note-meta"><a href="/notes">Continuity Notes</a> · {dateLabel}</p>
+  <h1>{note.data.title}</h1>
+  <div class="content">
+    <Content />
+  </div>
+  <p class="note-next">
+    Not sure which pillar to check first? Start with the <a href="/diagnostics/continuity-scan">Continuity Scan</a>.
+  </p>
+</BaseLayout>
+
+<style>
+  .note-meta {
+    color: var(--cream-dim);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  .note-next {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(122, 128, 196, 0.25);
+  }
+</style>

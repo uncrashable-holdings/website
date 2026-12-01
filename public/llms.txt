@@ -38,3 +38,7 @@ The pages below are the canonical entry points into the knowledge system, genera
 - [Creative Continuity](https://uncrashableholdings.com/verticals/creatives): Applies the framework to rights, catalog, platform dependence, and uneven income for musicians, artists, and other creatives
 - [Home Continuity](https://uncrashableholdings.com/verticals/homeowner): Applies the framework to equity, title, debt, and survivor planning for households
 - [Nonprofit Continuity](https://uncrashableholdings.com/verticals/nonprofit): Applies the framework to founder dependence, governance, and funding concentration in nonprofits
+
+## Notes
+
+- [Continuity gaps rarely stay in one category.](https://uncrashableholdings.com/notes/continuity-gaps-rarely-stay-in-one-category): Shows how a continuity gap in one pillar spreads to the others, and where to look first

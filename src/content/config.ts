@@ -50,10 +50,19 @@ const verticals = defineCollection({
   schema: pageSchema,
 });
 
+// Continuity Notes: dated short posts. Same governance fields as every other
+// page, plus the publication date. Notes declare no `references`, so they
+// never change the Editorial Gravity of the pages they link to.
+const notes = defineCollection({
+  type: 'content',
+  schema: pageSchema.extend({ date: z.string().date() }),
+});
+
 export const collections = {
   framework,
   diagnostics,
   'continuity-architecture': continuityArchitecture,
   about,
   verticals,
+  notes,
 };
