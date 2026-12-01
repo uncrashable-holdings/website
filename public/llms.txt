@@ -28,7 +28,7 @@ The pages below are the canonical entry points into the knowledge system, genera
 
 ## About
 
-- [About](https://uncrashableholdings.com/about): Names the founder of Uncrashable Holdings, his credentials, and the origin story behind the AOIDR framework.
+- [About](https://uncrashableholdings.com/about): Names the founder of Uncrashable Holdings, his credentials, the origin story behind the AOIDR framework, and the mission.
 
 ## Verticals
 
