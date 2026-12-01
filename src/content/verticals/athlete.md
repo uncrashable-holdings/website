@@ -150,7 +150,7 @@ An athlete is at the peak of earning power. Contracts are signed, a team is in p
 - **Hidden condition:** Structurally exposed
 - **Primary pillar:** Resilience
 
-The athlete doesn't necessarily need higher earnings. It needs a designed way to recover when the original plan stops working.
+The athlete doesn't necessarily need higher earnings. They need a designed way to recover when the original plan stops working.
 
 ## The First Honest Look
 
