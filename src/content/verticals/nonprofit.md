@@ -4,7 +4,7 @@ exclusiveResponsibility: "Applies the framework to founder dependence, governanc
 status: "Published"
 evidenceLevel: "D"
 references: ["continuity-scan", "aoidr", "invisible-fragility"]
-lastUpdated: "2026-11-13"
+lastUpdated: "2026-12-01"
 lastReviewed: "2026-07-07"
 ---
 
@@ -135,6 +135,20 @@ The organization can absorb disruption without abandoning its purpose.
 The strongest nonprofit is not the one with the most devoted founder.
 
 It is the one whose mission can continue after that founder is no longer carrying it.
+
+## Continuity in Practice
+
+*Illustrative scenario. Not a client case.*
+
+### The nonprofit that couldn't sign a check.
+
+An executive director becomes unexpectedly unavailable. Programs are funded. Employees are ready. The board is intact. But nobody has the necessary banking authority.
+
+- **Visible condition:** Financially stable
+- **Hidden condition:** Structurally exposed
+- **Primary pillar:** Authority
+
+The organization doesn't necessarily need more money. It needs documented, transferable decision-making authority.
 
 ## The First Honest Look
 

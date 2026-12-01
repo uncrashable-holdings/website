@@ -4,7 +4,7 @@ exclusiveResponsibility: "Applies the framework to equity, title, debt, and surv
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-11-13"
+lastUpdated: "2026-12-01"
 lastReviewed: "2026-07-07"
 ---
 
@@ -137,6 +137,20 @@ Recovery has been considered before life demands it.
 The strongest household is not the one with the highest income.
 
 It is the one that can continue functioning when one person is no longer carrying it.
+
+## Continuity in Practice
+
+*Illustrative scenario. Not a client case.*
+
+### The household where only one person knew.
+
+A household runs smoothly. Bills are paid, the home is maintained, the family feels secure. Then the person who managed everything becomes unavailable, and the passwords, accounts, policies, and instructions turn out to live only in their head.
+
+- **Visible condition:** Organized
+- **Hidden condition:** Structurally exposed
+- **Primary pillar:** Documentation
+
+The household doesn't necessarily need more resources. It needs information that someone else can find and use.
 
 ## The First Honest Look
 

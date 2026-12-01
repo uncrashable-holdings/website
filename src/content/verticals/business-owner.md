@@ -4,7 +4,7 @@ exclusiveResponsibility: "Applies the framework to key-person dependence, succes
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-11-13"
+lastUpdated: "2026-12-01"
 lastReviewed: "2026-07-07"
 ---
 
@@ -135,6 +135,20 @@ Recovery has already been considered before disruption arrives.
 The strongest business is not the one with the busiest owner.
 
 It is the one that can continue creating value when that owner is no longer carrying it.
+
+## Continuity in Practice
+
+*Illustrative scenario. Not a client case.*
+
+### The business whose key relationships belonged to one person.
+
+A founder becomes unexpectedly unavailable. Revenue is steady. Clients are loyal. The team is capable. But the key contracts, accounts, and client relationships are held in the founder's name, and no one else can transfer them.
+
+- **Visible condition:** Profitable
+- **Hidden condition:** Structurally exposed
+- **Primary pillar:** Ownership
+
+The business doesn't necessarily need more clients. It needs ownership and control that can move without depending on one person.
 
 ## The First Honest Look
 

@@ -4,7 +4,7 @@ exclusiveResponsibility: "Applies the framework to rights, catalog, platform dep
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-11-20"
+lastUpdated: "2026-12-01"
 lastReviewed: "2026-11-20"
 ---
 
@@ -149,6 +149,20 @@ Recovery has been considered before the platform changes or the work stops.
 The strongest creative is not the one with the biggest audience.
 
 It is the one whose work can keep reaching people, and keep paying for the life behind it, when the creator is no longer holding it up.
+
+## Continuity in Practice
+
+*Illustrative scenario. Not a client case.*
+
+### The creative career that paused when its creator did.
+
+Work is in demand. The audience is engaged. Projects are in motion. But the income depends on the creator showing up, and when they cannot, nothing continues.
+
+- **Visible condition:** In demand
+- **Hidden condition:** Structurally exposed
+- **Primary pillar:** Income
+
+The career doesn't necessarily need more work. It needs income that can continue without the creator in the room.
 
 ## The First Honest Look
 

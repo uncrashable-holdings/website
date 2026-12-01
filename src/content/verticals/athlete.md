@@ -4,7 +4,7 @@ exclusiveResponsibility: "Applies the framework to earning-window and identity-t
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-11-13"
+lastUpdated: "2026-12-01"
 lastReviewed: "2026-07-07"
 ---
 
@@ -137,6 +137,20 @@ Recovery has been considered before it becomes necessary.
 The strongest athlete is not the one with the longest career.
 
 It is the one whose life can continue creating opportunity after competition is no longer carrying it.
+
+## Continuity in Practice
+
+*Illustrative scenario. Not a client case.*
+
+### The athlete whose plan had no second path.
+
+An athlete is at the peak of earning power. Contracts are signed, a team is in place, and the finances are managed. Then an injury ends the season, and with it the income every other part of the plan depended on. No recovery path was ever designed.
+
+- **Visible condition:** At peak performance
+- **Hidden condition:** Structurally exposed
+- **Primary pillar:** Resilience
+
+The athlete doesn't necessarily need higher earnings. It needs a designed way to recover when the original plan stops working.
 
 ## The First Honest Look
 

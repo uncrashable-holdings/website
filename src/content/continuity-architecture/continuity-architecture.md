@@ -4,7 +4,7 @@ exclusiveResponsibility: "Explains Continuity Architecture as the engagement tha
 status: "Published"
 evidenceLevel: "D"
 references: ["continuity-stress-test", "continuity-scan", "methodology", "ifi"]
-lastUpdated: "2026-11-13"
+lastUpdated: "2026-12-01"
 lastReviewed: "2026-07-07"
 ---
 
@@ -57,6 +57,18 @@ Resilience becomes designed.
 Recommendations still exist.
 
 They are not the deliverable.
+
+## The Continuity Folder
+
+What your people need when you're unavailable.
+
+- **Documented authority**
+- **Transferable control**
+- **Income continuity**
+- **Accessible information**
+- **Defined recovery procedures**
+
+*Illustrative concept of the folder's contents. Not a client example.*
 
 ## Individually Scoped
 
