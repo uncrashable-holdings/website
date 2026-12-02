@@ -15,7 +15,7 @@ For every page, in order, no skipping ahead:
 - [ ] URL slug confirmed against the Page Registry's URL (Canonical) column — **machine-checkable:** script this diff, don't eyeball it
 - [ ] Meta title set
 - [ ] Meta description set
-- [ ] Direct-Answer block present and correctly positioned at the top of the page
+- [ ] Direct-Answer block present and correctly positioned at the top of the page (not required for Continuity Notes)
 - [ ] Schema applied (Organization, Article, DefinedTerm, FAQ, or Breadcrumb, whichever this page's type requires per Site Architecture §9)
 - [ ] Editorial links verified — **machine-checkable, and the one that matters most:** crawl the published page, extract the real in-content links, diff them against the Page Registry's Referenced By and References columns, flag any mismatch. Do not rely on a human re-reading the page and trusting their own memory. That exact failure mode has already broken this system twice.
 - [ ] CTA verified, resolves to a real, live URL, not a placeholder

@@ -8,6 +8,8 @@
 
 ## Direct-Answer Block (60-120 words, top of page, before anything else)
 
+*Exemption: Continuity Notes (`/notes`) do not need this block. See Site Architecture.*
+
 Prompt: if someone asked an AI "what is invisible fragility" and this paragraph was the only thing retrieved, would it stand alone as a complete, correct answer? No "as discussed above," no assuming the reader already knows AOIDR. Write it so it survives being lifted out of context entirely.
 
 *[your definition here]*

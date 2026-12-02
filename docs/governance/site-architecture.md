@@ -23,6 +23,8 @@ So the site isn't built as a narrative you walk through. It's built as a library
 
 **Practical implication for you:** every page needs a 60 to 120 word direct-answer block near the top, before the poetry starts. Lead with the definition. Then get lyrical. AI systems weight the first third of a page heaviest when deciding what to extract, so bury the thesis and you bury your citation odds.
 
+**Exemption: Continuity Notes.** The notes at `/notes` are exempt from the direct-answer block. A note is a short dated post that works through one idea and ends on a question, and it is not a page whose job is to define a term. Notes never define canonical terms. They link to the canonical pages that do.
+
 ---
 
 ## 2. Conceptual Hierarchy (fixed from v1, corrected again from v2, sharpened once more for v1.0)
