@@ -55,7 +55,12 @@ const verticals = defineCollection({
 // never change the Editorial Gravity of the pages they link to.
 const notes = defineCollection({
   type: 'content',
-  schema: pageSchema.extend({ date: z.string().date() }),
+  schema: pageSchema.extend({
+    date: z.string().date(),
+    // "Framework note" is the default. "In the news" marks a reaction to a
+    // real event and should carry a source link in its body.
+    kind: z.enum(['Framework note', 'In the news']).default('Framework note'),
+  }),
 });
 
 export const collections = {

@@ -41,4 +41,30 @@ The pages below are the canonical entry points into the knowledge system, genera
 
 ## Notes
 
+- [5 places continuity can break](https://uncrashableholdings.com/notes/5-places-continuity-can-break): Frames continuity breaks as five unanswered questions, one for each pillar
+- [AOIDR: The Five Pillars of Invisible Fragility](https://uncrashableholdings.com/notes/aoidr-the-five-pillars-of-invisible-fragility): Introduces the five AOIDR pillars as the areas where dependence on one person hides
 - [Continuity gaps rarely stay in one category.](https://uncrashableholdings.com/notes/continuity-gaps-rarely-stay-in-one-category): Shows how a continuity gap in one pillar spreads to the others, and where to look first
+- [Could someone else run your life](https://uncrashableholdings.com/notes/could-someone-else-run-your-life): Asks whether someone else could run a household for 90 days and what would be hardest to hand off
+- [Could someone find what they need without you](https://uncrashableholdings.com/notes/could-someone-find-what-they-need-without-you): Explains why information that exists but cannot be found stops the work
+- [Documentation is part of continuity](https://uncrashableholdings.com/notes/documentation-is-part-of-continuity): Explains why documentation is part of continuity and what someone else needs to find
+- [One Framework. Five Gap Fixes.](https://uncrashableholdings.com/notes/one-framework-five-gap-fixes): Summarizes the five pillars as five connected gap fixes
+- [One Gap. One Fix: Authority](https://uncrashableholdings.com/notes/one-gap-one-fix-authority): Explains why trusted people still need confirmed authority to act
+- [One Gap. One Fix: Business](https://uncrashableholdings.com/notes/one-gap-one-fix-business): Names the owner-dependence gap in a business and possible fixes
+- [One Gap. One Fix: Digital Access](https://uncrashableholdings.com/notes/one-gap-one-fix-digital-access): Explains digital access as a continuity issue and why an access map beats a password list
+- [One Gap. One Fix: Documentation](https://uncrashableholdings.com/notes/one-gap-one-fix-documentation): Explains why knowledge in one person's head is a continuity gap and what a fix needs
+- [One Gap. One Fix: Household](https://uncrashableholdings.com/notes/one-gap-one-fix-household): Names the one-person-carries-it gap in a household and possible fixes
+- [One Gap. One Fix: Income](https://uncrashableholdings.com/notes/one-gap-one-fix-income): Describes how income continuity depends on one person working, and options to keep commitments moving
+- [One Gap. One Fix: Nonprofit](https://uncrashableholdings.com/notes/one-gap-one-fix-nonprofit): Names the leader-dependence gap in a nonprofit and possible fixes
+- [One Gap. One Fix: Ownership](https://uncrashableholdings.com/notes/one-gap-one-fix-ownership): Separates owning an asset from controlling, accessing, and transferring it
+- [One Gap. One Fix: Resilience](https://uncrashableholdings.com/notes/one-gap-one-fix-resilience): Describes a resilience gap in children's coverage and one possible fix, a child rider
+- [The IFI is the starting point for a continuity review.](https://uncrashableholdings.com/notes/the-ifi-is-the-starting-point-for-a-continuity-review): Explains how the IFI works as the starting point for a continuity review
+- [What depends on the owner](https://uncrashableholdings.com/notes/what-depends-on-the-owner): Lists what a business may depend on its owner to control, and asks what would still move
+- [What happens after the first break](https://uncrashableholdings.com/notes/what-happens-after-the-first-break): Explains resilience as knowing what happens after the first thing breaks
+- [What happens when one income stops](https://uncrashableholdings.com/notes/what-happens-when-one-income-stops): Shows how a household's expenses continue when its one income stops
+- [What the Invisible Fragility Index measures](https://uncrashableholdings.com/notes/what-the-invisible-fragility-index-measures): Explains what the Invisible Fragility Index examines and what it is not measuring
+- [What we build](https://uncrashableholdings.com/notes/what-we-build): Describes what Continuity Architecture builds, from mapping dependencies to organized instructions
+- [What would still work if you couldn't?](https://uncrashableholdings.com/notes/what-would-still-work-if-you-couldnt): Asks what still works if the one person who holds the systems and decisions is unavailable
+- [Where does continuity break first](https://uncrashableholdings.com/notes/where-does-continuity-break-first): Names the dependency in a household, business, and nonprofit and asks what would stop first
+- [Who can act if you can't](https://uncrashableholdings.com/notes/who-can-act-if-you-cant): Shows how authority gaps hide behind ordinary decisions and how to document them
+- [Who owns what your people depend on](https://uncrashableholdings.com/notes/who-owns-what-your-people-depend-on): Shows how ownership gaps stay invisible until a transition and how to document them
+- [Would income continue without you](https://uncrashableholdings.com/notes/would-income-continue-without-you): Asks whether income would continue if its one source became unavailable
