@@ -49,3 +49,11 @@ A body of work can reach an audience while the rights, accounts, catalog, and in
 How musicians, artists, and other creatives keep their work, and the life it supports, running beyond the creator.
 
 [Explore Creatives →](/verticals/creatives)
+
+### Military
+
+Service can look disciplined and ready while the people and structures behind it still cannot act, access, or decide without the service member.
+
+How active-duty, reservist, and veteran households keep running through deployment, relocation, and the transition out of service.
+
+[Explore Military →](/verticals/military)

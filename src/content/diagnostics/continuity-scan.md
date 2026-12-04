@@ -4,7 +4,7 @@ exclusiveResponsibility: "Introduces the Continuity Scan as the entry-level diag
 status: "Published"
 evidenceLevel: "D"
 references: ["ifi"]
-lastUpdated: "2026-11-13"
+lastUpdated: "2026-12-04"
 lastReviewed: "2026-07-07"
 faq:
   - question: "What is the Continuity Scan?"
@@ -43,7 +43,7 @@ They can reveal whether one deserves attention.
 
 ## The Questions
 
-There is nothing to submit and nothing is scored. Read them, notice which ones you cannot answer quickly, and choose the version that fits your situation: [Household](#household), [Business Owner](#business-owner), or [Nonprofit](#nonprofit).
+There is nothing to submit and nothing is scored. Read them, notice which ones you cannot answer quickly, and choose the version that fits your situation: [Household](#household), [Business Owner](#business-owner), [Nonprofit](#nonprofit), or [Military](#military).
 
 ### Household
 
@@ -74,6 +74,16 @@ There is nothing to submit and nothing is scored. Read them, notice which ones y
 5. **Resilience.** When one piece fails, does the rest hold, or cascade?
 
 <a href="https://tally.so/r/A7yMVy" class="action">Take the Nonprofit Invisible Fragility Index</a>
+
+### Military
+
+Your mission may be ready. Is the life you're leaving behind?
+
+1. **Authority.** If you became unreachable tomorrow, who has the legal authority to make critical decisions on your behalf?
+2. **Ownership.** Do your account ownership, beneficiary designations, and property arrangements reflect your current life and intentions?
+3. **Income.** What continues financially when orders change, household employment is interrupted, or military service ends?
+4. **Documentation.** Could someone you trust locate and use your critical records without contacting you?
+5. **Resilience.** If an unexpected disruption occurred during deployment, relocation, or separation, what recovery structure would already be in place?
 
 ## What the Scan Does
 

@@ -4,13 +4,13 @@ exclusiveResponsibility: "Applies the framework to equity, title, debt, and surv
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-12-01"
+lastUpdated: "2026-12-04"
 lastReviewed: "2026-07-07"
 ---
 
 **Home continuity is the ability of a household to continue functioning when a spouse, parent, caregiver, wage earner, or primary decision-maker becomes unavailable. Within the Uncrashable Methodology, home continuity is examined through five structural pillars: Authority, Ownership, Income, Documentation, and Resilience. A home is not structurally strong simply because it is financially comfortable. It is strong when the household can continue functioning without depending on one person to keep everything together.**
 
-**Household is one of five applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears inside households, the AOIDR page explains how the five pillars relate as a complete continuity model.**
+**Household is one of six applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears inside households, the AOIDR page explains how the five pillars relate as a complete continuity model.**
 
 ---
 

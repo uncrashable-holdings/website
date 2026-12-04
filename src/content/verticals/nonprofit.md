@@ -4,13 +4,13 @@ exclusiveResponsibility: "Applies the framework to founder dependence, governanc
 status: "Published"
 evidenceLevel: "D"
 references: ["continuity-scan", "aoidr", "invisible-fragility"]
-lastUpdated: "2026-12-01"
+lastUpdated: "2026-12-04"
 lastReviewed: "2026-07-07"
 ---
 
 **Nonprofit continuity is the ability of an organization to keep serving its mission when a founder, executive, board leader, funding source, or critical employee becomes unavailable. Within the Uncrashable Methodology, nonprofit continuity is examined through five structural pillars: Authority, Ownership, Income, Documentation, and Resilience. A nonprofit is not structurally strong merely because its programs are active. It is strong when the mission can continue without depending on one person to hold the organization together.**
 
-**Nonprofit is one of five applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears inside mission-driven organizations, the AOIDR page explains how the five pillars relate as a complete continuity model.**
+**Nonprofit is one of six applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears inside mission-driven organizations, the AOIDR page explains how the five pillars relate as a complete continuity model.**
 
 ---
 

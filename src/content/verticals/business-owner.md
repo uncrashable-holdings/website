@@ -4,13 +4,13 @@ exclusiveResponsibility: "Applies the framework to key-person dependence, succes
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-12-01"
+lastUpdated: "2026-12-04"
 lastReviewed: "2026-07-07"
 ---
 
 **Business continuity is the ability of a company to continue creating value when an owner, founder, partner, executive, key employee, customer, or critical process becomes unavailable. Within the Uncrashable Methodology, business continuity is examined through five structural pillars: Authority, Ownership, Income, Documentation, and Resilience. A business is not structurally strong simply because it is profitable. It is strong when the enterprise can continue without depending on one person to hold it together.**
 
-**Business Owner is one of five applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears inside privately held businesses, the AOIDR page explains how the five pillars relate as a complete continuity model.**
+**Business Owner is one of six applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears inside privately held businesses, the AOIDR page explains how the five pillars relate as a complete continuity model.**
 
 ---
 

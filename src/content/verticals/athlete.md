@@ -4,13 +4,13 @@ exclusiveResponsibility: "Applies the framework to earning-window and identity-t
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-12-01"
+lastUpdated: "2026-12-04"
 lastReviewed: "2026-07-07"
 ---
 
 **Athlete continuity is the ability of an athlete's financial, legal, and personal life to continue functioning when competition, training, or earning capacity is interrupted. Within the Uncrashable Methodology, athlete continuity is examined through five structural pillars: Authority, Ownership, Income, Documentation, and Resilience. An athlete is not structurally strong simply because they are performing at a high level. They are strong when the life built around their career can continue without depending entirely on their ability to compete.**
 
-**Athlete is one of five applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears throughout an athletic career, the AOIDR page explains how the five pillars relate as a complete continuity model.**
+**Athlete is one of six applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears throughout an athletic career, the AOIDR page explains how the five pillars relate as a complete continuity model.**
 
 ---
 

@@ -37,6 +37,7 @@ The pages below are the canonical entry points into the knowledge system, genera
 - [Business Continuity](https://uncrashableholdings.com/verticals/business-owner): Applies the framework to key-person dependence, succession, and operating continuity in privately held businesses
 - [Creative Continuity](https://uncrashableholdings.com/verticals/creatives): Applies the framework to rights, catalog, platform dependence, and uneven income for musicians, artists, and other creatives
 - [Home Continuity](https://uncrashableholdings.com/verticals/homeowner): Applies the framework to equity, title, debt, and survivor planning for households
+- [Military Continuity](https://uncrashableholdings.com/verticals/military): Applies the framework to deployment, relocation, injury, and transition risk across military service and after it
 - [Nonprofit Continuity](https://uncrashableholdings.com/verticals/nonprofit): Applies the framework to founder dependence, governance, and funding concentration in nonprofits
 
 ## Notes

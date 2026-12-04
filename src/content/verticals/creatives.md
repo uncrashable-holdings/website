@@ -4,13 +4,13 @@ exclusiveResponsibility: "Applies the framework to rights, catalog, platform dep
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-12-01"
+lastUpdated: "2026-12-04"
 lastReviewed: "2026-11-20"
 ---
 
 **Creative continuity is the ability of a creative's work, income, rights, and business affairs to keep functioning when the creator is unavailable, when a release or commission cycle stalls, or when a platform, label, or partner changes the terms. Within the Uncrashable Methodology, creative continuity is examined through five structural pillars: Authority, Ownership, Income, Documentation, and Resilience. A creative is not structurally strong simply because the work is good or the audience is growing. They are strong when the work and the life around it can continue without depending on one person, one platform, or one deal.**
 
-**Creatives is one of five applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears across a creative career, the AOIDR page explains how the five pillars relate as a complete continuity model.**
+**Creatives is one of six applications of the [AOIDR](/framework/aoidr) framework. While this page examines how [Invisible Fragility](/framework/invisible-fragility) appears across a creative career, the AOIDR page explains how the five pillars relate as a complete continuity model.**
 
 ---
 
