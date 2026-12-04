@@ -4,7 +4,7 @@ exclusiveResponsibility: "Applies the framework to founder dependence, governanc
 status: "Published"
 evidenceLevel: "D"
 references: ["continuity-scan", "aoidr", "invisible-fragility"]
-lastUpdated: "2026-12-04"
+lastUpdated: "2026-12-03"
 lastReviewed: "2026-07-07"
 ---
 

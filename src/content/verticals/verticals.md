@@ -3,8 +3,8 @@ title: "Applications"
 exclusiveResponsibility: "Explains that Invisible Fragility takes a different shape in each world and routes to each application"
 status: "Published"
 evidenceLevel: "D"
-references: ["homeowner", "business-owner", "nonprofit", "athlete", "creatives", "aoidr"]
-lastUpdated: "2026-12-01"
+references: ["homeowner", "business-owner", "nonprofit", "athlete", "creatives", "military", "aoidr"]
+lastUpdated: "2026-12-03"
 lastReviewed: "2026-07-07"
 ---
 

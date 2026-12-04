@@ -4,7 +4,7 @@ exclusiveResponsibility: "Applies the framework to rights, catalog, platform dep
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-12-04"
+lastUpdated: "2026-12-03"
 lastReviewed: "2026-11-20"
 ---
 

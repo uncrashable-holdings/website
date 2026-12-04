@@ -4,7 +4,7 @@ exclusiveResponsibility: "Introduces the Continuity Scan as the entry-level diag
 status: "Published"
 evidenceLevel: "D"
 references: ["ifi"]
-lastUpdated: "2026-12-04"
+lastUpdated: "2026-12-03"
 lastReviewed: "2026-07-07"
 faq:
   - question: "What is the Continuity Scan?"
