@@ -79,6 +79,8 @@ Military life has recurring disruptions built into the career itself. Six circum
 5. **Injury or incapacitation.** Transferring decision-making and activating recovery.
 6. **Separation or retirement.** Rebuilding continuity beyond the military institution.
 
+Continuity also covers the hardest case. If a service member does not return, the people left behind need to know what exists, who to contact, and what happens next.
+
 ## What Invisible Fragility Looks Like in Military Life
 
 Military life is built around planned absence. That can make an unplanned gap harder to see.

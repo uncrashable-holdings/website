@@ -48,7 +48,7 @@ Invisible Fragility  →  Continuity Scan  →  Continuity        →  Verticals
 - **Knowledge** teaches. Invisible Fragility, AOIDR, Methodology. Nothing here is for sale, everything here is for understanding.
 - **Assessment** measures. The Continuity Scan, the IFI, the Stress Test — these are products, free or paid, and they exist to produce a score, not just an idea.
 - **Application** applies. Continuity Architecture, the actual engagement (Core / Advanced / Sovereign), is where knowledge and assessment convert into work you get paid for.
-- **Specialization** adapts. The five verticals take everything above and translate it into a specific world.
+- **Specialization** adapts. The six verticals take everything above and translate it into a specific world.
 
 People don't search for methodologies. They search for the ache. "Why does everything fall apart when the founder leaves." "What happens to my family if I die without a plan." "Why did my business partner's death wreck the whole company." Invisible Fragility owns that ache in language. AOIDR is what you hand them once they're already nodding. Methodology is the "why continuity beats optimization" belief sitting underneath all of it, which is why it gets its own page but never its own step in the funnel.
 
