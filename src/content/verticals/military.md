@@ -4,8 +4,8 @@ exclusiveResponsibility: "Applies the framework to deployment, relocation, injur
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-12-03"
-lastReviewed: "2026-12-03"
+lastUpdated: "2026-12-04"
+lastReviewed: "2026-12-04"
 ---
 
 **Military continuity is the ability of a service member's financial, legal, and personal life to keep functioning when they are deployed, relocated, injured, separated from service, or otherwise unavailable. Within the Uncrashable Methodology, it is examined through five structural pillars: Authority, Ownership, Income, Documentation, and Resilience. It applies to every service member, whether single or married, active duty, reservist, or retired, and to veterans and dual-military households. A service member is not structurally strong simply because they are mission ready. They are strong when the life built around their service can continue without depending entirely on their presence.**
@@ -78,10 +78,6 @@ Military life has recurring disruptions built into the career itself. Six circum
 4. **Relocation.** Preserving income, access, records, and household stability.
 5. **Injury or incapacitation.** Transferring decision-making and activating recovery.
 6. **Separation or retirement.** Rebuilding continuity beyond the military institution.
-
-The lifecycle adds six circumstances to examine without changing the five pillars.
-
-It also means this application stays relevant long after someone takes off the uniform.
 
 ## What Invisible Fragility Looks Like in Military Life
 
