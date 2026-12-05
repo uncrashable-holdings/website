@@ -164,3 +164,5 @@ No diagnosis.
 Just a clearer view of what still works when someone is away.
 
 <a href="/diagnostics/continuity-scan#military" class="action">Start the Continuity Scan →</a>
+
+To evaluate your exposure independently, take the [Military Invisible Fragility Index](https://tally.so/r/YjW8o0).

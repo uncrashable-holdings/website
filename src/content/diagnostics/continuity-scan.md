@@ -85,6 +85,8 @@ Your mission may be ready. Is the life you're leaving behind?
 4. **Documentation.** Could someone you trust locate and use your critical records without contacting you?
 5. **Resilience.** If an unexpected disruption occurred during deployment, relocation, or separation, what recovery structure would already be in place?
 
+<a href="https://tally.so/r/YjW8o0" class="action">Take the Military Invisible Fragility Index</a>
+
 ## What the Scan Does
 
 The Continuity Scan introduces continuity thinking.
