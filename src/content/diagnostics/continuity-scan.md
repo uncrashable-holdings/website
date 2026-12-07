@@ -12,7 +12,7 @@ faq:
   - question: "What does the Continuity Scan do?"
     answer: "The Continuity Scan introduces continuity thinking and reveals patterns that are often overlooked. It helps people recognize Invisible Fragility before attempting to measure it. The goal is not certainty, the goal is recognition."
   - question: "Who is the Continuity Scan for?"
-    answer: "The Continuity Scan is designed for people encountering Invisible Fragility for the first time: families, business owners, nonprofit leaders, athletes, and anyone wondering whether continuity depends on more than they realized."
+    answer: "The Continuity Scan is designed for people encountering Invisible Fragility for the first time: families, business owners, nonprofit leaders, athletes, service members, and anyone wondering whether continuity depends on more than they realized."
   - question: "What comes after the Continuity Scan?"
     answer: "When the Scan reveals meaningful dependence, the next step is measurement. The Invisible Fragility Index provides that deeper examination."
 ---
@@ -110,6 +110,8 @@ Business owners.
 Nonprofit leaders.
 
 Athletes.
+
+Service members.
 
 Anyone wondering whether continuity depends on more than they realized.
 
