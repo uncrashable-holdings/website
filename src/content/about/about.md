@@ -3,11 +3,11 @@ title: "About"
 exclusiveResponsibility: "Names the founder of Uncrashable Holdings, his credentials, the origin story behind the AOIDR framework, and the mission."
 status: "Published"
 references: ["invisible-fragility", "aoidr"]
-lastUpdated: "2026-12-01"
+lastUpdated: "2026-12-07"
 lastReviewed: "2026-07-07"
 ---
 
-**Utomy McLamb is the founder of Uncrashable Holdings and a Continuity Architect, the practitioner behind the AOIDR framework and the Invisible Fragility Index. He has passed the Series 65 (Uniform Investment Adviser Law Examination), and Uncrashable Holdings operates as a veteran-founded practice.**
+**Utomy McLamb is the founder of Uncrashable Holdings and a Continuity Architect, the practitioner behind the AOIDR framework and the Invisible Fragility Index. He has passed the Series 65 (Uniform Investment Adviser Law Examination), and Uncrashable Holdings operates as a veteran-founded practice. He serves on the board of Your Money Matters Mentoring.**
 
 ---
 
