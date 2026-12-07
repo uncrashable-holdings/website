@@ -4,7 +4,7 @@ exclusiveResponsibility: "Introduces the Invisible Fragility Index as the measur
 status: "Published"
 evidenceLevel: "D"
 references: ["continuity-stress-test", "continuity-architecture"]
-lastUpdated: "2026-12-01"
+lastUpdated: "2026-12-07"
 lastReviewed: "2026-07-07"
 faq:
   - question: "What is the Invisible Fragility Index?"
@@ -64,6 +64,8 @@ Choose the Index written for your situation.
 <a href="https://tally.so/r/zEMW4k" class="action">Creatives Invisible Fragility Index</a>
 
 <a href="https://tally.so/r/Bzl2YR" class="action">Athlete Invisible Fragility Index</a>
+
+<a href="https://tally.so/r/YjW8o0" class="action">Military Invisible Fragility Index</a>
 
 ## What Comes Next
 

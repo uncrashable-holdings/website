@@ -4,7 +4,7 @@ exclusiveResponsibility: "Applies the framework to deployment, relocation, injur
 status: "Published"
 evidenceLevel: "D"
 references: ["aoidr", "invisible-fragility", "continuity-scan"]
-lastUpdated: "2026-12-04"
+lastUpdated: "2026-12-07"
 lastReviewed: "2026-12-04"
 ---
 
