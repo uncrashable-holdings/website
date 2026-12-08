@@ -4,7 +4,7 @@ This is the source for the Uncrashable Holdings public site, the canonical refer
 
 ## What is in here
 
-- `src/content/config.ts`: the schema. This is the Page Registry as validated types. A malformed Status or Evidence Level fails the build.
+- `src/content.config.ts`: the schema. This is the Page Registry as validated types. A malformed Status or Evidence Level fails the build.
 - Five content collections:
   - `framework/` (8): Invisible Fragility, AOIDR, the five pillars, and Methodology.
   - `diagnostics/` (4): the Diagnostics hub, Continuity Scan, Invisible Fragility Index, Continuity Stress Test.
@@ -33,7 +33,7 @@ npm run build           # generates llms.txt, then static build to dist/
 
 ## How to extend it
 
-1. Write a new `.md` file in an existing collection, or a new collection following the same pattern in `config.ts`.
+1. Write a new `.md` file in an existing collection, or a new collection following the same pattern in `content.config.ts`.
 2. Fill in the frontmatter honestly. The schema checks type, not truth.
 3. Add real links to other pages in the body, and declare them in `references`.
 4. Run both verification scripts. Fix the actual problem; never silence the check.
