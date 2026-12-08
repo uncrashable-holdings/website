@@ -4,7 +4,7 @@ exclusiveResponsibility: "Introduces the Invisible Fragility Index as the measur
 status: "Published"
 evidenceLevel: "D"
 references: ["continuity-stress-test", "continuity-architecture"]
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-08"
 lastReviewed: "2026-07-07"
 faq:
   - question: "What is the Invisible Fragility Index?"
@@ -73,6 +73,6 @@ Measurement identifies where fragility exists.
 
 It does not explain why.
 
-When findings concentrate in one or two areas, a scoped [Continuity Architecture](/continuity-architecture) engagement may be the direct next step.
-
 When dependencies interact across several pillars, the [Continuity Stress Test](/diagnostics/continuity-stress-test) investigates why before anything is built.
+
+When findings concentrate in one or two areas, a scoped [Continuity Architecture](/continuity-architecture) engagement may be the direct next step.
