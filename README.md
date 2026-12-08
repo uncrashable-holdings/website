@@ -5,12 +5,13 @@ This is the source for the Uncrashable Holdings public site, the canonical refer
 ## What is in here
 
 - `src/content.config.ts`: the schema. This is the Page Registry as validated types. A malformed Status or Evidence Level fails the build.
-- Five content collections:
+- Six content collections:
   - `framework/` (8): Invisible Fragility, AOIDR, the five pillars, and Methodology.
   - `diagnostics/` (4): the Diagnostics hub, Continuity Scan, Invisible Fragility Index, Continuity Stress Test.
   - `continuity-architecture/` (1): the individually scoped engagement the diagnostics lead into.
   - `about/` (1): the practitioner's identity and credentials.
-  - `verticals/` (5): the Applications hub and the Homeowner, Business Owner, Nonprofit, and Athlete pages. The public label is "Applications"; the URL and folder stay `verticals`.
+  - `verticals/` (7): the Applications hub and the Household (file `homeowner`), Business Owner, Nonprofit, Creatives, Athlete, and Military pages. The public label is "Applications"; the URL and folder stay `verticals`.
+  - `notes/` (27): Continuity Notes, short dated posts that declare no references.
 - Hand-written pages: Home, Start Here (deliberately unlinked from navigation), Contact, Privacy, Disclaimer, and the 404 page.
 - `src/layouts/BaseLayout.astro`: the shared shell. Head metadata, canonical and Open Graph tags, self-hosted fonts, Visual Doctrine styling, skip link, landmarks, navigation, and footer. `FrameworkLayout.astro` wraps it for collection-backed pages.
 - `src/components/`: `Nav`, `Footer`, and the schema.org JSON-LD components (Organization, Person, BreadcrumbList).
