@@ -10,5 +10,14 @@ export default defineConfig({
   // Astro 7's HTML compression drops the space before an inline link at a
   // line break ("through the<a>"). Keep the whitespace as written.
   compressHTML: false,
+  // Astro 7 minifies CSS with Lightning CSS, which writes media queries as
+  // (width<=480px). Safari before 16.4 ignores that form. Target Safari 14 so
+  // the classic (max-width:480px) form is kept and older iPhones keep their
+  // small-screen layout.
+  vite: {
+    build: {
+      cssTarget: 'safari14',
+    },
+  },
   integrations: [sitemap()],
 });
