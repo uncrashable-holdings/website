@@ -3,12 +3,12 @@ title: "Diagnostics"
 exclusiveResponsibility: "Introduces the Uncrashable Diagnostics as one family of assessments and explains how the three levels differ only in depth, not in framework."
 status: "Published"
 evidenceLevel: "D"
-references: ["continuity-scan", "ifi", "continuity-stress-test", "methodology", "continuity-architecture"]
-lastUpdated: "2026-07-07"
+references: ["continuity-scan", "ifi", "continuity-review", "methodology", "continuity-architecture"]
+lastUpdated: "2026-12-08"
 lastReviewed: "2026-07-07"
 ---
 
-**The Uncrashable Diagnostics are a family of assessments built on the AOIDR framework. Each examines the same five pillars of continuity using a different level of depth. The framework does not change. Only the depth of examination changes.**
+**The Uncrashable Diagnostics are a family of assessments built on the AOIDR framework. Each is built on the same five pillars of continuity and works at a different level of depth. The framework does not change. Only the depth of examination changes.**
 
 ## One Framework. Three Levels of Examination.
 
@@ -16,13 +16,13 @@ Every diagnostic asks the same underlying question.
 
 What still works when something important changes?
 
-They differ only in how deeply they investigate the answer.
+They differ only in how deeply they examine the answer.
 
 The Continuity Scan begins the conversation.
 
 The Invisible Fragility Index measures the structure.
 
-The Continuity Stress Test investigates the findings.
+The complimentary Continuity Review interprets the findings.
 
 Different instruments.
 
@@ -68,21 +68,23 @@ Interpretation comes before action.
 
 [Explore the Invisible Fragility Index →](/diagnostics/ifi)
 
-## Continuity Stress Test
+## Continuity Review
 
-The Continuity Stress Test is the first investigation.
+The Continuity Review is the first interpretation.
 
-No fixed question set.
+A complimentary conversation.
 
-Structured investigation.
+Two pillars in focus.
 
-Its purpose is to examine why fragility exists, how dependencies interact, and where recoverability can be strengthened.
+One prioritized summary.
 
-It is designed for organizations ready to move beyond measurement into structural understanding.
+Its purpose is to show what your score means and what to address first.
 
-The goal is [Continuity Architecture](/continuity-architecture).
+It follows the Invisible Fragility Index.
 
-[Explore the Continuity Stress Test →](/diagnostics/continuity-stress-test)
+Help with design or implementation comes through [Continuity Architecture](/continuity-architecture).
+
+[Explore the Continuity Review →](/diagnostics/continuity-review)
 
 ## Which One Comes First?
 
@@ -90,7 +92,7 @@ Most people begin with the Continuity Scan.
 
 Some organizations begin with the Invisible Fragility Index because they already know continuity deserves attention.
 
-The Continuity Stress Test is designed for situations where understanding the structure matters more than measuring it.
+The Continuity Review follows the Index.
 
 There is no wrong starting point.
 
@@ -100,7 +102,7 @@ There is only the level of examination that best matches the question you are tr
 
 Every diagnostic is built on the same methodology.
 
-Every diagnostic examines the same five pillars.
+Every diagnostic is built on the same five pillars.
 
 Every diagnostic speaks the same language.
 

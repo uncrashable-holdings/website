@@ -1,6 +1,8 @@
 {
   "redirects": [
     { "source": "/ifi", "destination": "/diagnostics/ifi", "permanent": true },
-    { "source": "/ifi/", "destination": "/diagnostics/ifi", "permanent": true }
+    { "source": "/ifi/", "destination": "/diagnostics/ifi", "permanent": true },
+    { "source": "/diagnostics/continuity-stress-test", "destination": "/diagnostics/continuity-review", "permanent": true },
+    { "source": "/diagnostics/continuity-stress-test/", "destination": "/diagnostics/continuity-review", "permanent": true }
   ]
 }

@@ -4,7 +4,7 @@ exclusiveResponsibility: "Explains why the Uncrashable Methodology evaluates con
 status: "Published"
 evidenceLevel: "D"
 references: ["invisible-fragility", "aoidr", "diagnostics", "authority", "ownership", "income", "documentation", "resilience"]
-lastUpdated: "2026-07-07"
+lastUpdated: "2026-12-08"
 lastReviewed: "2026-07-07"
 ---
 
@@ -104,7 +104,7 @@ The Continuity Scan introduces the questions.
 
 The Invisible Fragility Index measures the structure.
 
-The Continuity Stress Test investigates the findings.
+The complimentary Continuity Review interprets the findings.
 
 Different instruments.
 

@@ -17,14 +17,14 @@ The pages below are the canonical entry points into the knowledge system, genera
 
 ## Diagnostics
 
+- [Continuity Review](https://uncrashableholdings.com/diagnostics/continuity-review): Introduces the Continuity Review as the complimentary conversation that follows the Invisible Fragility Index, focuses on two AOIDR pillars, and leaves a prioritized summary.
 - [Continuity Scan](https://uncrashableholdings.com/diagnostics/continuity-scan): Introduces the Continuity Scan as the entry-level diagnostic that reveals whether continuity deserves closer examination, without measuring or diagnosing fragility itself.
-- [Continuity Stress Test](https://uncrashableholdings.com/diagnostics/continuity-stress-test): Introduces the Continuity Stress Test as the investigative instrument that examines why fragility exists and how dependencies interact, with no fixed question set.
 - [Diagnostics](https://uncrashableholdings.com/diagnostics): Introduces the Uncrashable Diagnostics as one family of assessments and explains how the three levels differ only in depth, not in framework.
 - [Invisible Fragility Index](https://uncrashableholdings.com/diagnostics/ifi): Introduces the Invisible Fragility Index as the measurement instrument that produces a structured continuity profile across the five AOIDR pillars.
 
 ## Continuity Architecture
 
-- [Continuity Architecture](https://uncrashableholdings.com/continuity-architecture): Explains Continuity Architecture as the engagement that rebuilds a structure's authority, ownership, income, documentation, and resilience once the Invisible Fragility Index or a Continuity Stress Test reveals where it is fragile.
+- [Continuity Architecture](https://uncrashableholdings.com/continuity-architecture): Explains Continuity Architecture as the engagement that follows the Continuity Review, investigates why dependencies exist and how they interact, and rebuilds a structure's authority, ownership, income, documentation, and resilience.
 
 ## About
 

@@ -7,7 +7,7 @@ This is the source for the Uncrashable Holdings public site, the canonical refer
 - `src/content.config.ts`: the schema. This is the Page Registry as validated types. A malformed Status or Evidence Level fails the build.
 - Six content collections:
   - `framework/` (8): Invisible Fragility, AOIDR, the five pillars, and Methodology.
-  - `diagnostics/` (4): the Diagnostics hub, Continuity Scan, Invisible Fragility Index, Continuity Stress Test.
+  - `diagnostics/` (4): the Diagnostics hub, Continuity Scan, Invisible Fragility Index, Continuity Review.
   - `continuity-architecture/` (1): the individually scoped engagement the diagnostics lead into.
   - `about/` (1): the practitioner's identity and credentials.
   - `verticals/` (7): the Applications hub and the Household (file `homeowner`), Business Owner, Nonprofit, Creatives, Athlete, and Military pages. The public label is "Applications"; the URL and folder stay `verticals`.

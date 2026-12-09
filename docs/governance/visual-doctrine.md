@@ -35,7 +35,7 @@ Links carry two distinct responsibilities, never blended on the same page.
 
 **Indigo links** exist for context: Invisible Fragility, AOIDR, Authority, Ownership, Methodology, supporting framework pages, related concepts. Reader interpretation: "continue learning."
 
-**Gold links exist for action.** Every page contains exactly one primary action: the Continuity Scan, the Invisible Fragility Index, the Continuity Stress Test, Continuity Architecture. No page should have multiple competing gold actions.
+**Gold links exist for action.** Every page contains exactly one primary action: the Continuity Scan, the Invisible Fragility Index, the Continuity Review, Continuity Architecture. No page should have multiple competing gold actions.
 
 **Hub pages never carry a gold link, on principle, not by omission.** Diagnostics and Applications each present several structurally equal paths, and their entire job is helping a reader choose which one fits them, not pushing toward a single action. Presenting parallel options is indigo work, learning, by the doctrine's own definition. The gold moment happens on the page a reader lands on after choosing, not on the page that helped them choose. This isn't a temporary gap waiting on a decision. It's the rule, and it should hold for every future hub the same way.
 

@@ -42,11 +42,11 @@ Methodology isn't a step in the chain. It's what the whole chain stands on. And 
                             │
 Invisible Fragility  →  Continuity Scan  →  Continuity        →  Verticals
      AOIDR                  IFI               Architecture
-                        Stress Test
+                        Continuity Review
 ```
 
 - **Knowledge** teaches. Invisible Fragility, AOIDR, Methodology. Nothing here is for sale, everything here is for understanding.
-- **Assessment** measures. The Continuity Scan, the IFI, the Stress Test — these are products, free or paid, and they exist to produce a score, not just an idea.
+- **Assessment** measures. The Continuity Scan, the IFI, the Continuity Review — these are products, free or paid, and they exist to produce a score, not just an idea.
 - **Application** applies. Continuity Architecture, the actual engagement (Core / Advanced / Sovereign), is where knowledge and assessment convert into work you get paid for.
 - **Specialization** adapts. The six verticals take everything above and translate it into a specific world.
 
@@ -74,7 +74,7 @@ uncrashableholdings.com
 ├── /diagnostics (Hub page — explains the 3-stage stack)
 │   ├── /diagnostics/continuity-scan
 │   ├── /diagnostics/ifi (Invisible Fragility Index)
-│   └── /diagnostics/continuity-stress-test
+│   └── /diagnostics/continuity-review
 │
 ├── /continuity-architecture (Application layer — the actual engagement, Core / Advanced / Sovereign)
 │
@@ -217,7 +217,7 @@ Per-term template. Two metadata fields need a precise distinction or they'll col
 
 That relational layer is what turns twenty definition pages into an actual semantic network instead of a glossary nobody visits twice. Picture this five years out: someone asks an AI "what is Continuity Cost," and the answer traces back to one page that's existed for years and been refined a dozen times, with a visible history instead of a static blurb. That page reads as authoritative because it demonstrably is. It's also exactly the structure that makes DefinedTerm schema with `@id` cross-references worth doing (see §9).
 
-Terms to seed at launch: Invisible Fragility, AOIDR, Authority (pillar), Ownership (pillar), Income (pillar), Documentation (pillar), Resilience (pillar), Invisible Fragility Index, Continuity Scan, Continuity Stress Test, Continuity Architect, Continuity Architecture, Organizational Topology, Recoverability, Continuity Cost, Unavailability, Uncrashable (the actual dictionary definition you've already locked).
+Terms to seed at launch: Invisible Fragility, AOIDR, Authority (pillar), Ownership (pillar), Income (pillar), Documentation (pillar), Resilience (pillar), Invisible Fragility Index, Continuity Scan, Continuity Review, Continuity Architect, Continuity Architecture, Organizational Topology, Recoverability, Continuity Cost, Unavailability, Uncrashable (the actual dictionary definition you've already locked).
 
 This is unglamorous work and it's the highest-leverage set of pages on the entire site for AI retrieval. Don't skip it because it's boring. Boring is the whole point — it's maximally extractable.
 

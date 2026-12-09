@@ -3,7 +3,7 @@ title: "Invisible Fragility Index"
 exclusiveResponsibility: "Introduces the Invisible Fragility Index as the measurement instrument that produces a structured continuity profile across the five AOIDR pillars."
 status: "Published"
 evidenceLevel: "D"
-references: ["continuity-stress-test", "continuity-architecture"]
+references: ["continuity-review"]
 lastUpdated: "2026-12-08"
 lastReviewed: "2026-07-07"
 faq:
@@ -14,7 +14,7 @@ faq:
   - question: "Who is the IFI for?"
     answer: "The IFI is designed for individuals and organizations ready to move beyond recognition into measurement, when continuity questions deserve more than instinct."
   - question: "What comes after the IFI?"
-    answer: "Measurement identifies where fragility exists, but it does not explain why. When dependencies interact across several pillars, the Continuity Stress Test investigates why before anything is built. When findings concentrate in one or two areas, a scoped Continuity Architecture engagement may be the direct next step."
+    answer: "The next step is the Continuity Review, a complimentary conversation that focuses on the two AOIDR pillars your report names as most fragile, or on two others that matter more to you. You see what your score means and what to address first, and you leave with a prioritized summary you can use on your own."
 ---
 
 **The Invisible Fragility Index is the measurement instrument of the Uncrashable Methodology. Through twenty-five questions across the five AOIDR pillars, it identifies where Invisible Fragility is concentrated and produces a structured continuity profile. The purpose of the IFI is not to predict disruption. It is to measure dependence before disruption reveals it.**
@@ -71,8 +71,6 @@ Choose the Index written for your situation.
 
 Measurement identifies where fragility exists.
 
-It does not explain why.
+The next step is the [Continuity Review](/diagnostics/continuity-review), a complimentary conversation about what your score means and what to address first.
 
-When dependencies interact across several pillars, the [Continuity Stress Test](/diagnostics/continuity-stress-test) investigates why before anything is built.
-
-When findings concentrate in one or two areas, a scoped [Continuity Architecture](/continuity-architecture) engagement may be the direct next step.
+<a href="https://tally.so/r/9N9BGV" class="action">Request a Continuity Review</a>

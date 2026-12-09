@@ -1,14 +1,14 @@
 ---
 title: "Continuity Architecture"
-exclusiveResponsibility: "Explains Continuity Architecture as the engagement that rebuilds a structure's authority, ownership, income, documentation, and resilience once the Invisible Fragility Index or a Continuity Stress Test reveals where it is fragile."
+exclusiveResponsibility: "Explains Continuity Architecture as the engagement that follows the Continuity Review, investigates why dependencies exist and how they interact, and rebuilds a structure's authority, ownership, income, documentation, and resilience."
 status: "Published"
 evidenceLevel: "D"
-references: ["continuity-stress-test", "continuity-scan", "methodology", "ifi"]
-lastUpdated: "2026-12-01"
+references: ["continuity-review", "continuity-scan", "methodology", "ifi"]
+lastUpdated: "2026-12-08"
 lastReviewed: "2026-07-07"
 ---
 
-**Continuity Architecture is the engagement in which Uncrashable Holdings redesigns the structures a diagnostic reveals to be fragile. It does not deliver a report. It delivers a rebuilt structure: documented authority, transferable ownership, diversified income, durable knowledge, and designed recovery. Every element is intentionally designed rather than left to chance. The engagement begins where diagnosis ends and continues until the structure can withstand the disruption it was built to survive.**
+**Continuity Architecture is the engagement in which Uncrashable Holdings redesigns the structures a diagnostic reveals to be fragile. It does not deliver a report. It delivers a rebuilt structure: documented authority, transferable ownership, diversified income, durable knowledge, and designed recovery. Every element is intentionally designed rather than left to chance. The engagement follows the Continuity Review and continues until the structure can withstand the disruption it was built to survive.**
 
 ---
 
@@ -36,11 +36,13 @@ Architecture cannot, because it becomes the thing doing the work.
 
 ## From Investigation to Structure
 
-The [Continuity Stress Test](/diagnostics/continuity-stress-test) reveals where dependencies concentrate and why.
+Continuity Architecture follows the [Continuity Review](/diagnostics/continuity-review), the complimentary conversation that comes after the [Invisible Fragility Index](/diagnostics/ifi).
 
-Continuity Architecture is what gets built once that understanding exists.
+The engagement begins with deeper investigation: why each dependency exists, and how the dependencies interact.
 
-When the [Invisible Fragility Index](/diagnostics/ifi) shows fragility concentrated in a small number of places, the understanding may already be sufficient, and a scoped engagement can begin from the Index itself.
+What gets built follows from that understanding.
+
+<a href="https://tally.so/r/9N9BGV" class="action">Request a Continuity Review</a>
 
 Findings become architecture.
 

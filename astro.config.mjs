@@ -6,6 +6,7 @@ export default defineConfig({
   // /ifi is printed on the Continuity Scan rack cards.
   redirects: {
     '/ifi': '/diagnostics/ifi',
+    '/diagnostics/continuity-stress-test': '/diagnostics/continuity-review',
   },
   // Astro 7's HTML compression drops the space before an inline link at a
   // line break ("through the<a>"). Keep the whitespace as written.
